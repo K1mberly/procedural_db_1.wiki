@@ -17,8 +17,13 @@ El else es en caso de que la base de datos no devuelva nada y manda un mensaje d
 ***
   
 Manual PHP (Referencias):  
-1. require_once  
+1. require_once
+![](https://cloud.githubusercontent.com/assets/17814110/17745245/bf79d282-6470-11e6-8efc-cf423f36c6cf.PNG)  
+
 2. mysqli_query  
+![](https://cloud.githubusercontent.com/assets/17814110/17750925/70bea54a-648a-11e6-987a-5a6b4380f1a9.PNG)  
+Se realiza la consulta del query a la base de datos  
+
 3. mysqli_fetch_array  
 4. $_POST  
 5. $_SESSION  
