@@ -25,6 +25,8 @@ Manual PHP (Referencias):
 Se realiza la consulta del query a la base de datos  
 
 3. mysqli_fetch_array  
+![](https://cloud.githubusercontent.com/assets/17814110/17753028/f58accfa-6493-11e6-8df0-42ff856b3254.PNG)  
+
 4. $_POST  
 5. $_SESSION  
 6. isset()  
