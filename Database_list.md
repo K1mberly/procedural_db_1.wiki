@@ -3,3 +3,5 @@
 
 Primero se conecta a la base de datos incluyendo el archivo mysqli_connect.php  
 Se crea la variable query con la consulta sql correspondiente. Previamente esta consulta debera ser probada en phpMyAdmin  
+Se realiza una consulta a la base de datos y la respuesta se guarda en la variable response en forma de una matriz  
+
