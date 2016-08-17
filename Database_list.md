@@ -18,21 +18,12 @@ El else es en caso de que la base de datos no devuelva nada y manda un mensaje d
   
 Manual PHP (Referencias):  
 1. require_once  
-
 2. mysqli_query  
-
-3.mysqli_fetch_array  
-
+3. mysqli_fetch_array  
 4. $_POST  
-
 5. $_SESSION  
-
 6. isset()  
-
 7. Operadores logicos ( &&, or, ==, !=)  
-
 8. Header('Location: xxxx')  
-
 9. session_start()  
-
 10. mysqli_close  
