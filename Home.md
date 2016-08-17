@@ -1,0 +1,1 @@
+Este es un ejemplo de como consultar, agregar y eliminar registros de una base de datos
