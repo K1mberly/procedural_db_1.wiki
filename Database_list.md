@@ -27,10 +27,17 @@ Se realiza la consulta del query a la base de datos
 
 **3. mysqli_fetch_array**  
 ![](https://cloud.githubusercontent.com/assets/17814110/17753028/f58accfa-6493-11e6-8df0-42ff856b3254.PNG) 
-Corta el primer vector de una matriz, quedando esta con un vector menos. El vector cortado se le asigna a una variable nueva. 
+Corta el primer vector de una matriz, quedando esta con un vector menos. El vector cortado se le asigna a una variable nueva.  
+
 **4. $_POST**  
-  
-5. $_SESSION  
+![](https://cloud.githubusercontent.com/assets/17814110/17784361/dddd35da-6541-11e6-9a0f-0474b02baa79.PNG)  
+El metodo post lo que hace es mandar lo que se escribio en los campos a la pagina indicada en el action del formulario.  
+
+**5. $_GET**  
+
+El metodo get manda la información a través de la url, la variable GET no requiere de un formulario que le mande informacion.  
+
+**5. $_SESSION**
 6. isset()  
 7. Operadores logicos ( &&, or, ==, !=)  
 8. Header('Location: xxxx')  
