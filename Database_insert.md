@@ -15,7 +15,6 @@ En la linea 44 la variable de sesion aviso se vacia.
 En el formulario cuando se presiona el boton submit se envia la informacion del textarea a tynimce_process.php mediante el metodo post.  
 
 **tinymce_process.php**  
-![](https://cloud.githubusercontent.com/assets/17814110/17791335/40a85be0-6560-11e6-9cee-55815aa6c515.PNG)  
 ```
 <?php
 session_start();
