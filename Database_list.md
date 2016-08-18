@@ -37,10 +37,14 @@ El metodo post lo que hace es mandar lo que se escribio en los campos a la pagin
 
 El metodo get manda la información a través de la url, la variable GET no requiere de un formulario que le mande informacion.  
 
-**6. [[$_SESSION|http://php.net/manual/es/reserved.variables.session.php]]** 
-7. [[isset()|]]  
-8. [[Operadores logicos ( &&, or, ==, !=)|]] 
-9.[[Header('Location: xxxx')|]]   
+**6. [[$_SESSION|http://php.net/manual/es/reserved.variables.session.php]]**  
+ 
+**7. [[isset()|http://php.net/manual/es/function.isset.php]]**  
+  
+**8. [[Operadores logicos ( &&, or, ==, !=)|]]**  
+ 
+**9.[[Header('Location: xxxx')|http://php.net/manual/es/function.header.php]]**
+   
 **10. [[session_start()|http://php.net/manual/es/function.session-start.php]]**  
 Inicia una sesion  
 
