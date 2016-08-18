@@ -16,10 +16,11 @@ En el formulario cuando se presiona el boton submit se envia la informacion del 
 
 **tinymce_process.php**  
 ![](https://cloud.githubusercontent.com/assets/17814110/17791335/40a85be0-6560-11e6-9cee-55815aa6c515.PNG)  
-Se inicia sesion (1-3).  
-Se verifica la conexion a la base da datos (5).  
-Si se envio la data con submit en la linea 7 verifica que test existe y que no esta vacio. En la linea 8 inserta los valores de text en la base de datos, si la consulta para insertar los valores de text en la base de datos son true entonces la variable de sesion aviso verifica que se logro registrar, sino la variable de sesion aviso da error.    
-Cierra la conexion con la base da datos (15).  
-Te redirecciona a tinymce.php (18).  
+Se inicia sesion (linea 1-3).  
+Se incluye el archivo de conexion a la base da datos (linea 5).  
+Si se envio la data con submit en la linea 7 verifica que test existe y que no esta vacio. En la linea 8 la consulta sql a ejecutar se asigna en la variable sql.
+En la linea 10 se ejecuta la consulta a la base da datos mediante la funcion **query**, llamando a la conexion **dbc** mediante la funcion **query** con el parametro **sql**.  
+Cierra la conexion con la base da datos (linea 15).  
+Te redirecciona a tinymce.php (linea 18).  
 
 
