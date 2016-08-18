@@ -49,9 +49,10 @@ Determina si la variable esta definida (existe) y no es NULL.
 ![](https://cloud.githubusercontent.com/assets/17814110/17791038/d878fe22-655e-11e6-901c-240167732fff.PNG)  
 
 **9.[[Header('Location: xxxx')|http://php.net/manual/es/function.header.php]]**
+Sirve para redireccionar a otra pagina.  
    
 **10. [[session_start()|http://php.net/manual/es/function.session-start.php]]**  
-Inicia una sesion  
+Inicia una sesion.  
 
 **11. [[mysqli_close|http://php.net/manual/es/mysqli.close.php]]**  
-Cierra la conexion  
+Cierra una conexión previamente abierta a una base de datos.  
