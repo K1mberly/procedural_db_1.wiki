@@ -16,6 +16,27 @@ En el formulario cuando se presiona el boton submit se envia la informacion del 
 
 **tinymce_process.php**  
 ![](https://cloud.githubusercontent.com/assets/17814110/17791335/40a85be0-6560-11e6-9cee-55815aa6c515.PNG)  
+```
+<?php
+session_start();
+?>
+<?php
+require_once('../mysqli_connect.php');
+if(isset($_POST["submit"])){
+    if (isset($_POST["text"]) && $_POST["text"]!="" ) {
+        $sql = "INSERT INTO `tinymce`(`text_area`) VALUES ('".$_POST["text"]."')";
+
+        if ($dbc->query($sql) === TRUE) {
+          $_SESSION["aviso"]="New record created successfully";
+        } else {
+          $_SESSION["aviso"]="Error. No data was registered";
+        }
+        $dbc->close();
+    }
+}
+header('Location: tinymce.php');
+?>
+```
 Se inicia sesion (linea 1-3).  
 Se incluye el archivo de conexion a la base da datos (linea 5).  
 Si se envio la data con submit en la linea 7 verifica que test existe y que no esta vacio. En la linea 8 la consulta sql a ejecutar se asigna en la variable sql.
