@@ -12,5 +12,7 @@ Se copia el codigo dentro del head
 En la primera imagen se ven los botones con los diferentes estilos que Bootstrap da.  
 En la segunda imagen se muestran la forma en la aplicamos los botones para que envien a diferentes enlaces o documentos mediante href.  
 
-colores  
+**3. Colores**  
+![](https://cloud.githubusercontent.com/assets/17814110/17758588/4d3f21ea-64b6-11e6-9692-223783848520.PNG)    
+
 pantalla  
