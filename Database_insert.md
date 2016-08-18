@@ -34,7 +34,7 @@ header('Location: tinymce.php');
 ```
 Se inicia sesion (linea 1).  
 Se incluye el archivo de conexion a la base da datos (linea 2).  
-Si se envio la data con submit en la linea 3 verifica que test existe y que no esta vacio. En la linea 5 la consulta sql a ejecutar se asigna en la variable sql.
+Si se envio la data con submit en la linea 3, verifica que test existe y que no esta vacio en la linea 4. En la linea 5 la consulta sql a ejecutar se asigna en la variable sql.
 En la linea 7 se ejecuta la consulta a la base da datos mediante la funcion **query**, llamando a la conexion **dbc** mediante la funcion **query** con el parametro **sql**.  
 Cierra la conexion con la base da datos (linea 12).  
 Te redirecciona a tinymce.php (linea 15).  
