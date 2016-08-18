@@ -14,3 +14,12 @@ En la linea 44 la variable de sesion aviso se vacia.
 ![](https://cloud.githubusercontent.com/assets/17814110/17761448/cff52efc-64cc-11e6-9414-f30b92c00e72.PNG)  
 En el formulario cuando se presiona el boton submit se envia la informacion del textarea a tynimce_process.php mediante el metodo post.  
 
+**tinymce_process.php**  
+![](https://cloud.githubusercontent.com/assets/17814110/17791335/40a85be0-6560-11e6-9cee-55815aa6c515.PNG)  
+Se inicia sesion (1-3).  
+Se verifica la conexion a la base da datos (5).  
+Si se envio la data con submit en la linea 7 verifica que test existe y que no esta vacio. En la linea 8 inserta los valores de text en la base de datos, si la consulta para insertar los valores de text en la base de datos son true entonces la variable de sesion aviso verifica que se logro registrar, sino la variable de sesion aviso da error.    
+Cierra la conexion con la base da datos (15).  
+Te redirecciona a tinymce.php (18).  
+
+
