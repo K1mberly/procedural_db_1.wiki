@@ -7,6 +7,8 @@ En la linea 32 la condicion if (isset($_SESSION["aviso"])) nos dice que si exist
 Sino se crea una variable de sesion aviso vacia (34, 36). 
  
 ![](https://cloud.githubusercontent.com/assets/17814110/17761235/052e0154-64cb-11e6-9637-aa579a5c0498.PNG)  
-En la linea 42 la condicion if ($_SESSION["aviso"] != "") nos dice que si la variable de sesion no esta vacia, sino imprime con echo el contenido de la variable de sesion aviso
+En la linea 42 la condicion if ($_SESSION["aviso"] != "") nos dice que si la variable de sesion no esta vacia, sino imprime con echo el contenido de la variable de sesion aviso.  
+
 **2. HTML necesario**  
+![](https://cloud.githubusercontent.com/assets/17814110/17761448/cff52efc-64cc-11e6-9414-f30b92c00e72.PNG)  
 
