@@ -15,11 +15,8 @@ En la linea 44 la variable de sesion aviso se vacia.
 En el formulario cuando se presiona el boton submit se envia la informacion del textarea a tynimce_process.php mediante el metodo post.  
 
 **tinymce_process.php**  
-```
-<?php
+```php
 session_start();
-?>
-<?php
 require_once('../mysqli_connect.php');
 if(isset($_POST["submit"])){
     if (isset($_POST["text"]) && $_POST["text"]!="" ) {
@@ -34,7 +31,6 @@ if(isset($_POST["submit"])){
     }
 }
 header('Location: tinymce.php');
-?>
 ```
 Se inicia sesion (linea 1-3).  
 Se incluye el archivo de conexion a la base da datos (linea 5).  
