@@ -37,9 +37,12 @@ El metodo post lo que hace es mandar lo que se escribio en los campos a la pagin
 
 El metodo get manda la información a través de la url, la variable GET no requiere de un formulario que le mande informacion.  
 
-**5. $_SESSION**
-6. isset()  
-7. Operadores logicos ( &&, or, ==, !=)  
-8. Header('Location: xxxx')  
-9. session_start()  
-10. mysqli_close  
+**6. $_SESSION**  
+
+7. isset()  
+8. Operadores logicos ( &&, or, ==, !=)  
+9. Header('Location: xxxx')  
+**10. session_start()**  
+Inicia una sesion
+**11. mysqli_close**  
+Cierra la conexion  
