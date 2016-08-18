@@ -21,28 +21,28 @@ Manual PHP (Referencias):
 **1. [[require_once|http://php.net/manual/es/function.require-once.php]]**
 ![](https://cloud.githubusercontent.com/assets/17814110/17745245/bf79d282-6470-11e6-8efc-cf423f36c6cf.PNG)
   
-**2. mysqli_query**  
+**2. [[mysqli_query|http://php.net/manual/es/mysqli.query.php]]**  
 ![](https://cloud.githubusercontent.com/assets/17814110/17750925/70bea54a-648a-11e6-987a-5a6b4380f1a9.PNG)  
 Se realiza la consulta del query a la base de datos  
 
-**3. mysqli_fetch_array**  
+**3. [[mysqli_fetch_array|http://php.net/manual/es/function.mysql-fetch-array.php]]**  
 ![](https://cloud.githubusercontent.com/assets/17814110/17753028/f58accfa-6493-11e6-8df0-42ff856b3254.PNG)
 Corta el primer vector de una matriz, quedando esta con un vector menos. El vector cortado se le asigna a una variable nueva.  
 
-**4. $_POST**  
+**4. [[$_POST|http://php.net/manual/es/reserved.variables.post.php]]**  
 ![](https://cloud.githubusercontent.com/assets/17814110/17784361/dddd35da-6541-11e6-9a0f-0474b02baa79.PNG)  
 El metodo post lo que hace es mandar lo que se escribio en los campos a la pagina indicada en el action del formulario.  
 
-**5. $_GET**  
+**5. [[$_GET|http://php.net/manual/es/reserved.variables.get.php]]**  
 
 El metodo get manda la información a través de la url, la variable GET no requiere de un formulario que le mande informacion.  
 
-**6. $_SESSION** 
-7. isset()  
-8. Operadores logicos ( &&, or, ==, !=)  
-9. Header('Location: xxxx')  
-**10. session_start()**  
+**6. [[$_SESSION|http://php.net/manual/es/reserved.variables.session.php]]** 
+7. [[isset()|]]  
+8. [[Operadores logicos ( &&, or, ==, !=)|]] 
+9.[[Header('Location: xxxx')|]]   
+**10. [[session_start()|http://php.net/manual/es/function.session-start.php]]**  
 Inicia una sesion  
 
-**11. mysqli_close**  
+**11. [[mysqli_close|http://php.net/manual/es/mysqli.close.php]]**  
 Cierra la conexion  
