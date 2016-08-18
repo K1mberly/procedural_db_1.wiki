@@ -1,6 +1,6 @@
 **PHP necesario**  
 ![](https://cloud.githubusercontent.com/assets/17814110/17758747/a23f3a94-64b7-11e6-8ae9-887b3babbf23.PNG)   
-define = define la constante.  
+ 
 En la linea 2 se define la constante DB_USER con el valor de root  
 En la linea 3 se define la constante DB_PASSWORD con el valor de nyqazx  
 En la linea 4 se define la constante DB_HOST con el valor de localhost  
