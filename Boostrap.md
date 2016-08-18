@@ -1,5 +1,6 @@
 **1. Uso de Bootstrap**  
-a. Mediante CDN:  
+
+**a. Mediante CDN:**  
 
 Se copia el siguiente codigo dentro del head del html 
 
@@ -7,7 +8,7 @@ Se copia el siguiente codigo dentro del head del html
 
 `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>`  
 
-b. Instalandolo (FALTA COMPLETAR)
+**b. Instalandolo** (FALTA COMPLETAR)
 Se debera colocar instruccione de como usar bootstrap descargado y no mediante cdn  
 
 **2. Poner Boton**  
