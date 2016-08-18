@@ -12,4 +12,5 @@ En la linea 44 la variable de sesion aviso se vacia.
 
 **2. HTML necesario**  
 ![](https://cloud.githubusercontent.com/assets/17814110/17761448/cff52efc-64cc-11e6-9414-f30b92c00e72.PNG)  
+En el formulario cuando se presiona el boton submit se envia la informacion del textarea a tynimce_process.php mediante el metodo post.  
 
