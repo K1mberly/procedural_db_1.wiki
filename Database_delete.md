@@ -1,40 +1,33 @@
-**1. HTML y PHP necesario**  
-Con el siguiente codigo se crea el boton, se define el id como delete para que cumpla con las instrucciones del javascript delete.  
+**Proceso**
+```php
+     require_once('../mysqli_connect_1.php');
+     if(empty($_GET['id'])){
+        header('Location: tinymce_list.php');
+     }
+     $deleteArray=explode(",",$_GET['id']);
+     $k=0;
+     for ($i=0; $i < sizeof($deleteArray); $i++) {
+  	if (sizeof($deleteArray) >0) {
+        $sql= "DELETE FROM "."`tinymce`"." ";
+        $sql.= "WHERE `id`=". $deleteArray[$i];
+        $sql.= " LIMIT 1";
+        /*sobre la conexion abierta dbc se hace la consulta query tomando en cuenta el codigo $sql*/
+        if($dbc->query($sql)){
+           printf("%d fila modificada.\n", $dbc->affected_rows);
+        }
 
-```<a href="javascript:void(0)" class="btn btn-info" role="button" id="delete">Delete</a>```  
+  	    $k++;
+          echo "<br>";
+          echo "paso: "."<br>";
+          echo $sql."<br>";
+          echo $deleteArray[$i]."<br>";
+  	  }else{
+             echo "No se seleciono ningun checkbox: sizeof($deleteArray) <=0";
+  	  }
+     }
+     header('Location: tinymce_list.php');```    
 
-El siguiente codigo se desarrolla en la cuerpo de la tabla
-```if($response){
-              $contador=1;
-              while($row = mysqli_fetch_array($response)){
-        ?>
-        <tr>
-            <td class="col-sm-1">
-              <div class="form-group">
-                      <input type="checkbox" name="myCheckbox" value="<?php echo $row['id'];?>">
-                      <!--&nbsp; -->
-                      <a href="view_register.php?id=<?php echo $row['id'];?>">
-                          <?php echo $contador;
-                          $contador++;
-                          ?>
-                      </a>
-              </div>
-
-            </td>
-            <td><?php echo $row['text_area'];?></td>
-        </tr>
-
-        <?php
-              }
-          } else{
-                    echo "Couldn't issue database query<br />";
-                    echo mysqli_error($dbc);
-                }
-                // Close connection to the database
-                mysqli_close($dbc);```  
-
-botones  
-el proceso  =  delete_register     
-
-  
+En la linea 1 se conecta a la base de datos incluyendo el archivo mysqli_connect.php
+En la linea 2 si la variable id esta vacia no hace nada y regresa al archivo tinymce_list.php  
+En la linea 5
 
