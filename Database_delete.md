@@ -15,7 +15,6 @@
         if($dbc->query($sql)){
            printf("%d fila modificada.\n", $dbc->affected_rows);
         }
-
   	    $k++;
           echo "<br>";
           echo "paso: "."<br>";
@@ -30,3 +29,5 @@
 En la linea 1 se conecta a la base de datos incluyendo el archivo mysqli_connect.php
 En la linea 2 si la variable id esta vacia no hace nada y regresa al archivo tinymce_list.php  
 En la linea 5 se forma un vector con los elementos de id que esten separados por una coma, el vector se guarda en la variable $deleteArray.  
+En la linea 6 se inicializa la varisble k y se le da el valor de 0.  
+De la linea 9 - 22 se repite la 
