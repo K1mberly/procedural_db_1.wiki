@@ -25,9 +25,8 @@
              echo "No se seleciono ningun checkbox: sizeof($deleteArray) <=0";
   	  }
      }
-     header('Location: tinymce_list.php');```    
-
+     header('Location: tinymce_list.php');
+```   
 En la linea 1 se conecta a la base de datos incluyendo el archivo mysqli_connect.php
 En la linea 2 si la variable id esta vacia no hace nada y regresa al archivo tinymce_list.php  
-En la linea 5
-
+En la linea 5 se forma un vector con los elementos de id que esten separados por una coma, el vector se guarda en la variable $deleteArray.  
